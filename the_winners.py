@@ -1,4 +1,5 @@
 import streamlit as st
+st.image("logo.png",width=200)
 st.title("W- THE WINNERS")
 st.write("Bienvenu chez Joa! Ici on apprend,on partage,on gagne enseemble.")
 if st.button("Messages des ammis"):
